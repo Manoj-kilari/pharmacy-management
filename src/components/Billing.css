@@ -1,0 +1,170 @@
+.billing-layout {
+  display: grid;
+  grid-template-columns: 1fr 400px;
+  gap: 20px;
+  align-items: start;
+}
+
+.billing-form,
+.recent-bills {
+  padding: 24px;
+}
+
+.billing-form h3,
+.recent-bills h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.add-item-row {
+  display: flex;
+  gap: 12px;
+  align-items: flex-end;
+  margin-bottom: 20px;
+}
+
+.add-item-select {
+  flex: 1;
+}
+
+.add-item-qty {
+  width: 80px;
+}
+
+.add-item-btn {
+  flex-shrink: 0;
+}
+
+.cart-table {
+  margin-bottom: 20px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.qty-input {
+  width: 64px;
+  padding: 6px 8px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.875rem;
+}
+
+.billing-options {
+  margin-bottom: 16px;
+}
+
+.bill-summary {
+  background: var(--bg);
+  border-radius: var(--radius-sm);
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+.bill-summary-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  padding: 4px 0;
+  color: var(--text-muted);
+}
+
+.bill-summary-row span:last-child {
+  color: var(--text);
+  font-weight: 500;
+}
+
+.bill-total {
+  border-top: 1px solid var(--border);
+  margin-top: 8px;
+  padding-top: 12px;
+  font-size: 1rem;
+}
+
+.bill-total span {
+  font-weight: 700 !important;
+  color: var(--primary-dark) !important;
+}
+
+.billing-error {
+  color: var(--danger);
+  font-size: 0.875rem;
+  margin-bottom: 12px;
+}
+
+.btn-generate {
+  width: 100%;
+  justify-content: center;
+}
+
+.btn-generate:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.receipt-modal {
+  max-width: 420px;
+}
+
+.receipt-body {
+  padding: 24px !important;
+}
+
+.receipt-header {
+  text-align: center;
+  margin-bottom: 16px;
+  padding-bottom: 16px;
+  border-bottom: 1px dashed var(--border);
+}
+
+.receipt-header strong {
+  display: block;
+  font-size: 1.125rem;
+  color: var(--primary-dark);
+}
+
+.receipt-header span {
+  display: block;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.receipt-customer {
+  font-size: 0.875rem;
+  margin-bottom: 16px;
+}
+
+.receipt-items {
+  margin-bottom: 16px;
+}
+
+.receipt-item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  padding: 6px 0;
+}
+
+.receipt-payment {
+  text-align: center;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  margin-top: 16px;
+}
+
+@media (max-width: 1000px) {
+  .billing-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .add-item-row {
+    flex-wrap: wrap;
+  }
+
+  .add-item-qty {
+    width: 100%;
+  }
+}

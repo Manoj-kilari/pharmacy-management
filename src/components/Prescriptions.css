@@ -1,0 +1,215 @@
+.rx-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.rx-summary-card {
+  padding: 20px;
+  border-radius: var(--radius);
+  background: linear-gradient(135deg, #d97706, #b45309);
+  color: white;
+  text-align: center;
+}
+
+.rx-summary-verified {
+  background: linear-gradient(135deg, #059669, #047857);
+}
+
+.rx-summary-rejected {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+}
+
+.rx-count {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.rx-summary-card span:last-child {
+  font-size: 0.8125rem;
+  opacity: 0.9;
+}
+
+.prescriptions-layout {
+  display: grid;
+  grid-template-columns: 360px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.rx-list-panel {
+  overflow: hidden;
+}
+
+.rx-list-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.rx-list-controls .search-input {
+  max-width: none;
+}
+
+.rx-prescription-list {
+  list-style: none;
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.rx-prescription-item {
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--border);
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.rx-prescription-item:hover {
+  background: var(--bg);
+}
+
+.rx-prescription-item.active {
+  background: var(--primary-light);
+  border-left: 3px solid var(--primary);
+}
+
+.rx-item-main strong {
+  display: block;
+  font-size: 0.9375rem;
+}
+
+.rx-item-main span {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+}
+
+.rx-item-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.rx-detail-panel {
+  padding: 24px;
+  min-height: 500px;
+}
+
+.rx-detail-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--border);
+}
+
+.rx-detail-header h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.rx-detail-header span {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+}
+
+.rx-detail-section {
+  margin-bottom: 20px;
+}
+
+.rx-detail-section h3 {
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.rx-info-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.rx-info-grid label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 2px;
+}
+
+.rx-info-grid span {
+  font-size: 0.9375rem;
+  font-weight: 500;
+}
+
+.rx-validation-issues {
+  background: var(--danger-bg);
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  margin-bottom: 16px;
+}
+
+.rx-validation-issues h4 {
+  font-size: 0.875rem;
+  color: var(--danger);
+  margin-bottom: 8px;
+}
+
+.rx-validation-issues ul {
+  list-style: disc;
+  padding-left: 20px;
+  font-size: 0.8125rem;
+  color: var(--danger);
+}
+
+.rx-notes {
+  background: var(--bg);
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  margin-bottom: 16px;
+}
+
+.rx-notes label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
+
+.rx-notes p {
+  font-size: 0.875rem;
+}
+
+.rx-actions {
+  display: flex;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.rx-actions .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 900px) {
+  .prescriptions-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .rx-summary {
+    grid-template-columns: 1fr;
+  }
+}

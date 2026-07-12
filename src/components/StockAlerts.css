@@ -1,0 +1,136 @@
+.alert-summary {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.alert-summary-card {
+  padding: 20px;
+  border-radius: var(--radius);
+  text-align: center;
+  color: white;
+}
+
+.alert-summary-critical {
+  background: linear-gradient(135deg, #dc2626, #b91c1c);
+}
+
+.alert-summary-low {
+  background: linear-gradient(135deg, #d97706, #b45309);
+}
+
+.alert-summary-expiring {
+  background: linear-gradient(135deg, #2563eb, #1d4ed8);
+}
+
+.alert-summary-expired {
+  background: linear-gradient(135deg, #7c3aed, #6d28d9);
+}
+
+.alert-count {
+  display: block;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.alert-summary-card span:last-child {
+  font-size: 0.8125rem;
+  opacity: 0.9;
+}
+
+.alerts-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.alerts-section {
+  padding: 24px;
+}
+
+.alerts-section h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.alert-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.alert-card {
+  padding: 16px;
+  border-radius: var(--radius-sm);
+  background: var(--bg);
+  border: 1px solid var(--border);
+}
+
+.alert-card-critical {
+  border-left: 4px solid var(--danger);
+}
+
+.alert-card-low {
+  border-left: 4px solid var(--warning);
+}
+
+.alert-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 12px;
+}
+
+.alert-card-header strong {
+  display: block;
+  font-size: 0.9375rem;
+}
+
+.alert-card-header span {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+}
+
+.stock-bar {
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.stock-bar-fill {
+  height: 100%;
+  background: var(--primary);
+  border-radius: 4px;
+  transition: width 0.3s;
+}
+
+.alert-card-critical .stock-bar-fill {
+  background: var(--danger);
+}
+
+.alert-card-low .stock-bar-fill {
+  background: var(--warning);
+}
+
+.stock-info {
+  display: flex;
+  gap: 16px;
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  margin-bottom: 12px;
+}
+
+.stock-info strong {
+  color: var(--text);
+}
+
+@media (max-width: 800px) {
+  .alert-summary {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
